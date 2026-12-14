@@ -1,0 +1,59 @@
+# Environment variables & local secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.streamlit/cache/
+
+# Virtual environments
+.venv/
+.venv*/
+venv/
+env/
+ENV/
+
+# Python bytecode & packaging artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Test, lint, type-check & coverage caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# IDE & editor settings
+.idea/
+.vscode/
+
+# Logs, OS metadata & temporary files
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+tmp/
+temp/
+
+# Downloaded/generated test videos, GIFs & large model/archive artifacts
+test_videos/*.mp4
+test_videos/*.MP4
+*.mp4
+*.MP4
+*.avi
+*.mov
+*.mkv
+*.webm
+*.gif
+*.pth
+*.pt
+*.onnx
+*.tar
+*.zip
